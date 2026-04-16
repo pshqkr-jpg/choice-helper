@@ -1,0 +1,76 @@
+[
+  {
+    "item": "가디건/스웨트셔츠 (기모라벨링 확인)",
+    "time": 2892,
+    "match": {
+      "cate1cd": "02",
+      "cate2cd": "01",
+      "cate1nm": "여자상의",
+      "cate2nm": "티셔츠",
+      "manualReview": false,
+      "note": "가짜 투피스(假两件) 디자인의 니트 소재 티셔츠입니다.",
+      "translatedItemName": "실사~FW 신상 가짜 투피스 홀터넥 V넥 긴팔 니트 슬림 이너 티셔츠",
+      "translatedItemOptions": "블루, 연그레이, 옐로우그린, 살구, 블랙, FREE",
+      "matchedBy": "openai-inference"
+    }
+  },
+  {
+    "item": "미니원피스 (短裙连衣裙 - 롱원피스 오분류 여부)",
+    "time": 1796,
+    "match": {
+      "cate1cd": "05",
+      "cate2cd": "04",
+      "cate1nm": "스커트&원피스",
+      "cate2nm": "롱원피스",
+      "manualReview": false,
+      "translatedItemName": "한국 스타일 프렌치 스윗 무드 라운드넥 셔링 스트링 허리라인 강조 롱 원피스",
+      "translatedItemOptions": "블랙/살구, FREE",
+      "matchedBy": "openai-inference"
+    }
+  },
+  {
+    "item": "도트 투피스 세트",
+    "time": 2097,
+    "match": {
+      "cate1cd": "03",
+      "cate2cd": "01",
+      "cate1nm": "여자세트",
+      "cate2nm": "투피스 세트(S/S)",
+      "manualReview": false,
+      "note": "옵션에 단품 정보가 없고 색상/사이즈 정보만 포함되어 있어 세트로 분류하였습니다.",
+      "translatedItemName": "프렌치 빈티지 도트 투피스 V넥 슬림 슬링 나시 하이웨스트 힙업 스커트 2피스 세트",
+      "translatedItemOptions": "ONE COLOR, S, M, L",
+      "matchedBy": "openai-inference"
+    }
+  },
+  {
+    "item": "레이스 원피스+가디건 (투피스 단품)",
+    "time": 2297,
+    "match": {
+      "cate1cd": "03",
+      "cate2cd": "02",
+      "cate1nm": "여자세트",
+      "cate2nm": "투피스 단품(S/S)",
+      "manualReview": false,
+      "note": "옵션에 '가디건'이 포함되어 있어 '투피스 단품(S/S)'으로 강제 분류함.",
+      "translatedItemName": "실사 빅사이즈 여성 초봄 디자인 레이스 패치워크 자카드 하이웨스트 원피스 긴팔 가디건 2종 세트",
+      "translatedItemOptions": "화이트/가디건, L/XL/2XL/3XL/4XL",
+      "matchedBy": "openai-inference"
+    }
+  },
+  {
+    "item": "끈원피스+조끼 (투피스 단품)",
+    "time": 1938,
+    "match": {
+      "cate1cd": "03",
+      "cate2cd": "02",
+      "cate1nm": "여자세트",
+      "cate2nm": "투피스 단품(S/S)",
+      "manualReview": false,
+      "note": "옵션명에 '슬립 원피스(吊带裙)'와 '숄(숄)'이라는 아이템명이 명확히 포함되어 있어 분류 규칙 2항에 따라 세트가 아닌 '투피스 단품'으로 강제 분류함.",
+      "translatedItemName": "빅사이즈 분위기 여신 프린트 슬립 원피스 여름 화사한 스위트 청순 숙녀 휴양지 롱스커트",
+      "translatedItemOptions": "6052 야장미 슬립 원피스/숄, L/XL/2XL/3XL/4XL/M",
+      "matchedBy": "openai-inference"
+    }
+  }
+]
